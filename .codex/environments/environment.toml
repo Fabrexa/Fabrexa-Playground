@@ -5,4 +5,4 @@ name = "Fabrexa-Playground"
 [setup]
 script = '''
 git config --local user.name "Fabrexa Agent"
-git config --local user.email "140507572+Also-Ali-Sdg90@users.noreply.github.com"'''
+git config --local user.email "242155315+Fabrexa-Agent@users.noreply.github.com"'''
